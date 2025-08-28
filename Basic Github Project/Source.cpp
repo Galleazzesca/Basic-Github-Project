@@ -24,7 +24,7 @@ int main()
 	std::cout << "\"Sir,\" said I, \"or Madam, truly your forgiveness I implore;\n";
 	std::cout << "    But the fact is I was napping, and so gently you came rapping,\n";
 	std::cout << "    And so faintly you came tapping, tapping at my chamber door,\n";
-	std::cout << "That I scarce was sure I heard you\"-here I opened wide the door;-\n";
+	std::cout << "That I scarce was sure I heard you"-here I opened wide the door;-\n";
 	std::cout << "            Darkness there and nothing more.\n\n";
 	std::cout << "    Deep into that darkness peering, long I stood there wondering, fearing,\n";
 	std::cout << "Doubting, dreaming dreams no mortal ever dared to dream before;\n";
